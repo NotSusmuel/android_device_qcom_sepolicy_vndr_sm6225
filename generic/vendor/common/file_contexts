@@ -599,3 +599,6 @@
 
 # CHRE
 /vendor/bin/hw/android\.hardware\.contexthub-service\.qmi                             u:object_r:hal_contexthub_default_exec:s0
+
+# QTI AIDL BootControl HAL
+/(vendor|system/vendor)/bin/hw/android\.hardware\.boot-service\.qti                 u:object_r:hal_bootctl_default_exec:s0
